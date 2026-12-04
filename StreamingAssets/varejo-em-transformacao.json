@@ -1,0 +1,93 @@
+{
+  "tituloApp": "Varejo em Transformação",
+  "textoBotaoIniciar": "Iniciar",
+  "tituloIntro": "Introdução",
+  "paginasIntro": [
+    "O Mercado Ponto da Vila é um pequeno varejo de bairro que atende clientes da região há muitos anos. A loja mantém bom relacionamento com o público, mas percebeu mudanças importantes no comportamento dos consumidores: eles querem mais praticidade, informações claras, atendimento rápido e ofertas mais alinhadas às suas necessidades.",
+    "Para se adaptar a esse cenário, a gestão da loja decidiu iniciar uma transformação simples, realista e coerente com sua estrutura.\n\nAnalise as situações apresentadas, escolha as decisões que melhor atendem às necessidades dos consumidores e descubra como pequenas ações podem gerar melhorias significativas na experiência de compra.",
+    "Ao concluir a atividade, participe do fórum da unidade curricular para compartilhar suas escolhas, justificar suas decisões e conhecer as estratégias adotadas pelos demais colegas."
+  ],
+  "textoBotaoVoltar": "Voltar",
+  "textoBotaoAvancar": "Avançar",
+  "tituloInfo": "Como jogar:",
+  "textoInfo": "Arraste um dos cartões até a área de combinação e clique em \"Combinar\" para analisar a situação correspondente.",
+  "textoEnunciadoPrincipal": "Escolha uma transformação do varejo e indique uma ação prática para melhorar a experiência dos consumidores do Mercado Ponto da Vila.",
+  "textoConsumidor": "Consumidor",
+  "textoPlaceholderSoltura": "Arraste a opção escolhida até aqui",
+  "textoBotaoCombinar": "Combinar",
+  "tituloModalErro": "Ops! Ainda não é dessa vez.",
+  "subtituloModalErro": "Leia o feedback abaixo para entender o que pode ser melhorado e tente novamente. Se preferir, você pode sair e testar outra transformação.",
+  "textoBotaoTentarNovamente": "Tentar novamente",
+  "tituloModalAcerto": "Parabéns! Você acertou.",
+  "subtituloModalAcerto": "Confira abaixo o resumo da sua escolha. Agora você pode testar outra transformação ou seguir para o fórum para compartilhar sua análise com os colegas.",
+  "textoBotaoNovaCombinacao": "Fazer nova combinação",
+  "textoModalFinal": "Você fez todas as combinações!",
+  "combinacoes": [
+    {
+      "id": "dados",
+      "nomeCard": "Dados e\nPersonalização",
+      "nomeInline": "Dados e personalização",
+      "tituloQuiz": "Consumidor +\nDados e personalização",
+      "enunciado": "A loja percebe que envia as mesmas promoções para todos os clientes, mas nem sempre elas geram interesse. A equipe quer usar informações simples, como histórico de compra e preferências informadas pelo próprio cliente, para melhorar o relacionamento.\n\nQual ação é mais adequada para combinar consumidor e dados e personalização?",
+      "indiceCorreta": 0,
+      "alternativas": [
+        {
+          "texto": "A) Criar um cadastro com consentimento do cliente, registrar preferências e histórico de compra e enviar ofertas segmentadas conforme o perfil de consumo.",
+          "feedback": "Essa é a escolha mais adequada. A loja usa dados para tornar as ofertas mais relevantes e fortalecer o relacionamento, com consentimento, clareza e respeito às preferências do cliente."
+        },
+        {
+          "texto": "B) Separar os clientes por produtos que costumam comprar e enviar ofertas segmentadas, mas sem informar claramente como esses dados serão utilizados.",
+          "feedback": "A ação usa dados para melhorar as ofertas, mas falta transparência sobre o uso das informações. Isso pode reduzir a confiança do consumidor no relacionamento com a loja."
+        },
+        {
+          "texto": "C) Enviar cupons personalizados com base nas compras anteriores, mas sem abrir espaço para o cliente atualizar preferências ou escolher quais comunicações deseja receber.",
+          "feedback": "A ação personaliza ofertas com base no histórico de compras, mas limita o relacionamento. Sem atualização de preferências, a comunicação pode deixar de refletir as necessidades reais do cliente."
+        }
+      ]
+    },
+    {
+      "id": "conveniencia",
+      "nomeCard": "Conveniência",
+      "nomeInline": "Conveniência",
+      "tituloQuiz": "Consumidor + Conveniência",
+      "enunciado": "Parte dos clientes relata falta de tempo para fazer compras longas. Muitos passam pela loja no fim do dia e procuram soluções rápidas para levar produtos básicos sem enfrentar filas ou demora no atendimento.\n\nQual ação é mais adequada para combinar consumidor e conveniência?",
+      "indiceCorreta": 2,
+      "alternativas": [
+        {
+          "texto": "A) Oferecer entrega no bairro em uma faixa fixa de horário por dia, sem opção de retirada rápida ou compra previamente separada.",
+          "feedback": "A entrega pode trazer praticidade, mas o horário único limita a conveniência para clientes que precisam de soluções rápidas no fim do dia."
+        },
+        {
+          "texto": "B) Ampliar o horário de funcionamento da loja, mas manter o mesmo fluxo de atendimento e a mesma organização dos produtos.",
+          "feedback": "A ação pode ampliar o acesso à loja, mas não resolve diretamente a demora no atendimento nem reduz o esforço do consumidor durante a compra."
+        },
+        {
+          "texto": "C) Criar kits prontos de produtos básicos, com opção de retirada rápida no balcão ou compra antecipada pelo WhatsApp.",
+          "feedback": "Essa é a escolha mais adequada. Os kits prontos e a retirada rápida reduzem o tempo de compra e facilitam a rotina de clientes que buscam praticidade."
+        }
+      ]
+    },
+    {
+      "id": "tecnologia",
+      "nomeCard": "Tecnologia",
+      "nomeInline": "Tecnologia",
+      "tituloQuiz": "Consumidor + Tecnologia",
+      "enunciado": "Os clientes do Mercado Ponto da Vila gostam do atendimento presencial, mas muitos passaram a pedir informações pelo WhatsApp antes de sair de casa. Alguns querem saber se o produto está disponível, quais são as formas de pagamento e se é possível reservar a compra.\n\nQual ação é mais adequada para combinar consumidor e tecnologia?",
+      "indiceCorreta": 1,
+      "alternativas": [
+        {
+          "texto": "A) Criar uma página nas redes sociais para divulgar promoções, mas sem organizar um canal de resposta aos clientes.",
+          "feedback": "A ação usa tecnologia e ajuda na divulgação, mas não resolve a principal necessidade apresentada no contexto: responder dúvidas e facilitar a decisão antes da ida à loja."
+        },
+        {
+          "texto": "B) Criar atendimento por WhatsApp com catálogo simples, confirmação de disponibilidade e opção de pagamento digital.",
+          "feedback": "Essa é a escolha mais adequada. O WhatsApp responde diretamente ao novo comportamento dos consumidores, facilita a consulta antes da compra e mantém a proximidade do atendimento."
+        },
+        {
+          "texto": "C) Instalar um painel digital na entrada da loja com ofertas do dia, mas manter as dúvidas e reservas apenas no atendimento presencial.",
+          "feedback": "O painel digital pode melhorar a comunicação dentro da loja, mas atende principalmente quem já está no local. Ele não responde à necessidade dos clientes que querem consultar informações antes de sair de casa."
+        }
+      ]
+    }
+  ]
+}
