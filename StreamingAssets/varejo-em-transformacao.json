@@ -15,8 +15,8 @@
   "textoConsumidor": "Consumidor",
   "textoPlaceholderSoltura": "Arraste a opção escolhida até aqui",
   "textoBotaoCombinar": "Combinar",
-  "tituloModalErro": "Ops! Ainda não é dessa vez.",
-  "subtituloModalErro": "Leia o feedback abaixo para entender o que pode ser melhorado e tente novamente. Se preferir, você pode sair e testar outra transformação.",
+  "tituloModalErro": "Ops! Ainda não é desta vez.",
+  "subtituloModalErro": "Leia o <i>feedback</i> abaixo para entender o que pode ser melhorado e tente novamente. Se preferir, você pode sair e testar outra transformação.",
   "textoBotaoTentarNovamente": "Tentar novamente",
   "tituloModalAcerto": "Parabéns! Você acertou.",
   "subtituloModalAcerto": "Confira abaixo o resumo da sua escolha. Agora você pode testar outra transformação ou seguir para o fórum para compartilhar sua análise com os colegas.",
@@ -28,11 +28,11 @@
       "nomeCard": "Dados e\nPersonalização",
       "nomeInline": "Dados e personalização",
       "tituloQuiz": "Consumidor +\nDados e personalização",
-      "enunciado": "A loja percebe que envia as mesmas promoções para todos os clientes, mas nem sempre elas geram interesse. A equipe quer usar informações simples, como histórico de compra e preferências informadas pelo próprio cliente, para melhorar o relacionamento.\n\nQual ação é mais adequada para combinar consumidor e dados e personalização?",
+      "enunciado": "A loja percebe que envia as mesmas promoções para todos os clientes, mas nem sempre elas geram interesse. A equipe quer usar informações simples, como histórico de compras e preferências informadas pelo próprio cliente, para melhorar o relacionamento.\n\nQual ação é mais adequada para combinar consumidor e dados e personalização?",
       "indiceCorreta": 0,
       "alternativas": [
         {
-          "texto": "A) Criar um cadastro com consentimento do cliente, registrar preferências e histórico de compra e enviar ofertas segmentadas conforme o perfil de consumo.",
+          "texto": "A) Criar um cadastro com consentimento do cliente, registrar preferências e histórico de compras e enviar ofertas segmentadas conforme o perfil de consumo.",
           "feedback": "Essa é a escolha mais adequada. A loja usa dados para tornar as ofertas mais relevantes e fortalecer o relacionamento, com consentimento, clareza e respeito às preferências do cliente."
         },
         {
@@ -62,8 +62,8 @@
           "feedback": "A ação pode ampliar o acesso à loja, mas não resolve diretamente a demora no atendimento nem reduz o esforço do consumidor durante a compra."
         },
         {
-          "texto": "C) Criar kits prontos de produtos básicos, com opção de retirada rápida no balcão ou compra antecipada pelo WhatsApp.",
-          "feedback": "Essa é a escolha mais adequada. Os kits prontos e a retirada rápida reduzem o tempo de compra e facilitam a rotina de clientes que buscam praticidade."
+          "texto": "C) Criar <i>kits</i> prontos de produtos básicos, com opção de retirada rápida no balcão ou compra antecipada pelo WhatsApp.",
+          "feedback": "Essa é a escolha mais adequada. Os <i>kits</i> prontos e a retirada rápida reduzem o tempo de compra e facilitam a rotina de clientes que buscam praticidade."
         }
       ]
     },
@@ -77,7 +77,7 @@
       "alternativas": [
         {
           "texto": "A) Criar uma página nas redes sociais para divulgar promoções, mas sem organizar um canal de resposta aos clientes.",
-          "feedback": "A ação usa tecnologia e ajuda na divulgação, mas não resolve a principal necessidade apresentada no contexto: responder dúvidas e facilitar a decisão antes da ida à loja."
+          "feedback": "A ação usa tecnologia e ajuda na divulgação, mas não resolve a principal necessidade apresentada no contexto: responder a dúvidas e facilitar a decisão antes da ida à loja."
         },
         {
           "texto": "B) Criar atendimento por WhatsApp com catálogo simples, confirmação de disponibilidade e opção de pagamento digital.",
